@@ -1,8 +1,58 @@
 # Biologically inspired Graph-Based Language (Bagel)
 
+**NOTE:** The process of uploading the Bagel packages is not finished yet. Thus, the links to some documented packages may still be unavailable.
+
 ## Introduction
 
 Bagel is a graph-based programming language, which allows to graphically design a control algorithm and optimize or evolve an algorithm by utilizing learning methods such as genetic algorithms. The general concept is shown in the following figure:
+<br />
+<img width="600px" src="images/bagel.svg" />
+<br />
+
+The Bagel project includes a collection of tools allowing to
+design, execute, test, and validate Bagel graphs. The graphs can be
+defined in yaml files, see [Bagel-Format](bagel-format). The single
+components can either be build from source (see
+[install from source](#install-from-source)) or be installed via a precompiled
+package (tbd).
+[//]: # (see [precompiled package](#precompiled-package)).)
+
+## Tools and Libraries
+
+### [BagelMagic](bagel-magic-doc)
+  The BagelMagic GUI is a wizard to easily create a Bagel graph
+  for a selected robot model and to configure the
+  simulation to test the graph with the model in a selected simulation scenario
+  (office, outdoor, etc.). In the default use-case the user starts BagelMagic
+  to design and test Bagel graphs. <br />
+  <img width="600px" src="../images/bagel_magic.png" /> <br />
+
+### [BagelGui](bagel_gui)
+  BagelGui is an application to graphically visualize and edit Bagel graphs. <br />
+<img width="600px" src="images/bagel_gui.png" />
+
+### [c_bagel](c_bagel)
+  The c_bagel is a pure C implementation to load, execute, and save Bagel graphs.
+
+### [cpp_bagel_wrapper](https://github.com/dfki-ric/cpp_bagel_wrapper)
+  This library provides a comfortable interface to load and execute Bagel graphs from
+  within C++ projects.
+
+### [bagel_db](bagel_db)
+  A file system-based database to manage Bagel graphs.
+
+### [bagel_mars_deploy](https://github.com/dfki-ric/xrock_bagel_tools)
+  Command line tools to organize Bagel graphs of bagel_db.
+
+### [BagelMARS](https://github.com/dfki-ric/bagelmars)
+   An interface to the 3D-simulation tool [MARS](https://github.com/rock-simulation/mars).<br />
+  The Bagel graphs can be executed in the simulation tool to
+  test, plot, and export their output even if no robot is used. A robot model
+  can be generated with [Phobos](https://github.com/dfki-ric/phobos).
 
 
-Welcome to the bagel_wiki wiki!
+## Install from Source
+The following bootstrap script will use [PyBob](https://github.com/rock-simulation/pybob) to install the Bagel components:
+[bootstrap_magic.sh](https://raw.githubusercontent.com/dfki-git/bagel_wiki/master/scripts/bootstrap_magic.sh)
+
+**Note**: Run the script with `bash bootstrap_magic.sh`.
