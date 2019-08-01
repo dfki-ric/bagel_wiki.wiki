@@ -19,7 +19,7 @@ package (tbd).
 
 ## Tools and Libraries
 
-### [Bagel Magic](Bagel-Magic)
+### Bagel Magic ([link](Bagel-Magic))
   The BagelMagic GUI is a wizard to easily create a Bagel graph
   for a selected robot model and to configure the
   simulation to test the graph with the model in a selected simulation scenario
@@ -27,24 +27,24 @@ package (tbd).
   to design and test Bagel graphs. <br />
   <img width="600px" src="images/bagel_magic.png" /> <br />
 
-### [Bagel GUI](Bagel-GUI)
+### Bagel GUI ([link](Bagel-GUI))
   BagelGui is an application to graphically visualize and edit Bagel graphs. <br />
 <img width="600px" src="images/bagel_gui.png" />
 
-### [c_bagel](c_bagel)
+### c_bagel ([link](c_bagel))
   The c_bagel is a pure C implementation to load, execute, and save Bagel graphs.
 
-### [cpp_bagel_wrapper](https://github.com/dfki-ric/cpp_bagel_wrapper)
+### cpp_bagel_wrapper ([link](https://github.com/dfki-ric/cpp_bagel_wrapper))
   This library provides a comfortable interface to load and execute Bagel graphs from
   within C++ projects.
 
-### [bagel_db](bagel_db)
+### bagel_db ([link](bagel_db))
   A file system-based database to manage Bagel graphs.
 
-### [bagel_mars_deploy](https://github.com/dfki-ric/xrock_bagel_tools)
+### bagel_mars_deploy ([link](https://github.com/dfki-ric/xrock_bagel_tools))
   Command line tools to organize Bagel graphs of bagel_db.
 
-### [Bagel MARS](https://github.com/dfki-ric/bagelmars)
+### Bagel MARS ([link](https://github.com/dfki-ric/bagelmars))
    An interface to the 3D-simulation tool [MARS](https://github.com/rock-simulation/mars).<br />
   The Bagel graphs can be executed in the simulation tool to
   test, plot, and export their output even if no robot is used. A robot model
