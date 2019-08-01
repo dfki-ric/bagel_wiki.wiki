@@ -25,7 +25,7 @@ package (tbd).
   simulation to test the graph with the model in a selected simulation scenario
   (office, outdoor, etc.). In the default use-case the user starts BagelMagic
   to design and test Bagel graphs. <br />
-  <img width="600px" src="../images/bagel_magic.png" /> <br />
+  <img width="600px" src="images/bagel_magic.png" /> <br />
 
 ### [BagelGui](bagel_gui)
   BagelGui is an application to graphically visualize and edit Bagel graphs. <br />
