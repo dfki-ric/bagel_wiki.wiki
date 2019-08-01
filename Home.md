@@ -11,7 +11,7 @@ Bagel is a graph-based programming language, which allows to graphically design 
 
 The Bagel project includes a collection of tools allowing to
 design, execute, test, and validate Bagel graphs. The graphs can be
-defined in yaml files, see [Bagel-Format](bagel-format). The single
+defined in yaml files, see [Bagel-Format](Bagel-Format). The single
 components can either be build from source (see
 [install from source](#install-from-source)) or be installed via a precompiled
 package (tbd).
@@ -19,7 +19,7 @@ package (tbd).
 
 ## Tools and Libraries
 
-### [BagelMagic](bagel-magic-doc)
+### [Bagel Magic](Bagel-Magic)
   The BagelMagic GUI is a wizard to easily create a Bagel graph
   for a selected robot model and to configure the
   simulation to test the graph with the model in a selected simulation scenario
@@ -27,7 +27,7 @@ package (tbd).
   to design and test Bagel graphs. <br />
   <img width="600px" src="images/bagel_magic.png" /> <br />
 
-### [BagelGui](bagel_gui)
+### [Bagel GUI](Bagel-GUI)
   BagelGui is an application to graphically visualize and edit Bagel graphs. <br />
 <img width="600px" src="images/bagel_gui.png" />
 
@@ -44,7 +44,7 @@ package (tbd).
 ### [bagel_mars_deploy](https://github.com/dfki-ric/xrock_bagel_tools)
   Command line tools to organize Bagel graphs of bagel_db.
 
-### [BagelMARS](https://github.com/dfki-ric/bagelmars)
+### [Bagel MARS](https://github.com/dfki-ric/bagelmars)
    An interface to the 3D-simulation tool [MARS](https://github.com/rock-simulation/mars).<br />
   The Bagel graphs can be executed in the simulation tool to
   test, plot, and export their output even if no robot is used. A robot model
