@@ -41,7 +41,10 @@ package (tbd).
 ### bagel_db ([link](bagel_db))
   A file system-based database to manage Bagel graphs.
 
-### bagel_mars_deploy ([link](https://github.com/dfki-ric/xrock_bagel_tools))
+### bagel_unit_testing ([link](https://github.com/dfki-ric/bagel_unit_testing))
+  A small program that can be used to define desired input-output mapping of Bagel graphs and test them.
+
+### xrock_bagel_tools ([link](https://github.com/dfki-ric/xrock_bagel_tools))
   Command line tools to organize Bagel graphs of bagel_db.
 
 ### Bagel MARS ([link](https://github.com/dfki-ric/bagelmars))
