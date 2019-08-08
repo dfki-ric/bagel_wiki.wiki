@@ -21,9 +21,4 @@ echo "numCores: $logicalCpuCount" >> pybob.yml
 echo "pyScriptDir: ${DEV_DIR}/pybob" >> pybob.yml
 echo "rockFlavor: master" >> pybob.yml
 
-# clone build configuration
-./pybob.py buildconf
-
-cd ..
-source env.sh
-pybob/pybob.py bootstrap
+./pybob.py bootstrap
