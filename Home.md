@@ -56,6 +56,6 @@ package (tbd).
 
 ## Install from Source
 The following bootstrap script will use [PyBob](https://github.com/rock-simulation/pybob) to install the Bagel components:
-[bootstrap_magic.sh](https://raw.githubusercontent.com/dfki-git/bagel_wiki/master/scripts/bootstrap_magic.sh)
+[bootstrap_magic.sh](https://raw.githubusercontent.com/dfki-git/bagel_wiki/wiki/master/scripts/bootstrap_magic.sh)
 
 **Note**: Run the script with `bash bootstrap_magic.sh`.
