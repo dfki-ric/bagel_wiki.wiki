@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1" id="graph" viewBox="0 0 763.166 590" height="590mm" width="763.166mm">
+  <g id="distance_left" transform="translate(324.333,355)">
+    <rect style="opacity:1;fill:#eaffea;fill-opacity:1;fill-rule:nonzero;stroke:#4c7f4c;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="frame2" width="88.1674" height="88" x="0" y="0" ry="15" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="76.1674" y="18.6" id="label_1">
+      <tspan id="labeltext_1" x="8" y="18.6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">distance_left</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="26.75" y="35.2" id="label_2">
+      <tspan id="labeltext_2" x="8" y="35.2" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">PIPE</tspan>
+    </text>
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_1" width="29" height="24" x="4.5" y="50.2" ry="0" />
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_2" width="29" height="24" x="54.6674" y="50.2" ry="0" />
+    <rect ry="2.873735" x="-5.3332" y="57.6668" height="10.6664" width="10.6664" id="distance_left_in_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="16" y="57.88" id="label_3">
+      <tspan id="labeltext_3" x="6" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">in1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="30.5" y="69.88" id="label_4">
+      <tspan id="labeltext_4" x="6" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">double</tspan>
+    </text>
+    <rect ry="2.873735" x="82.8342" y="57.6668" height="10.6664" width="10.6664" id="distance_left_out_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="82.1674" y="57.88" id="label_5">
+      <tspan id="labeltext_5" x="82.1674" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">out1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="82.1674" y="69.88" id="label_6">
+      <tspan id="labeltext_6" x="82.1674" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">double</tspan>
+    </text>
+  </g>
+  <g id="distance_right" transform="translate(317.333,89)">
+    <rect style="opacity:1;fill:#eaffea;fill-opacity:1;fill-rule:nonzero;stroke:#4c7f4c;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="frame2" width="91.7386" height="88" x="0" y="0" ry="15" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="79.7386" y="18.6" id="label_7">
+      <tspan id="labeltext_7" x="8" y="18.6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">distance_right</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="26.75" y="35.2" id="label_8">
+      <tspan id="labeltext_8" x="8" y="35.2" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">PIPE</tspan>
+    </text>
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_1" width="29" height="24" x="4.5" y="50.2" ry="0" />
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_2" width="29" height="24" x="58.2386" y="50.2" ry="0" />
+    <rect ry="2.873735" x="-5.3332" y="57.6668" height="10.6664" width="10.6664" id="distance_right_in_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="16" y="57.88" id="label_9">
+      <tspan id="labeltext_9" x="6" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">in1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="30.5" y="69.88" id="label_10">
+      <tspan id="labeltext_10" x="6" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">double</tspan>
+    </text>
+    <rect ry="2.873735" x="86.4054" y="57.6668" height="10.6664" width="10.6664" id="distance_right_out_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="85.7386" y="57.88" id="label_11">
+      <tspan id="labeltext_11" x="85.7386" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">out1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="85.7386" y="69.88" id="label_12">
+      <tspan id="labeltext_12" x="85.7386" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">double</tspan>
+    </text>
+  </g>
+  <g id="left_wheel" transform="translate(656.333,139)">
+    <rect style="opacity:1;fill:#eaffea;fill-opacity:1;fill-rule:nonzero;stroke:#4c7f4c;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="frame2" width="95.6692" height="88" x="0" y="0" ry="15" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="62.0625" y="18.6" id="label_13">
+      <tspan id="labeltext_13" x="8" y="18.6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">left_wheel</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="26.75" y="35.2" id="label_14">
+      <tspan id="labeltext_14" x="8" y="35.2" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">PIPE</tspan>
+    </text>
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_1" width="29" height="24" x="4.5" y="50.2" ry="0" />
+    <rect style="opacity:1;fill:#ffe5b2;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_2" width="29" height="24" x="62.1692" y="50.2" ry="0" />
+    <rect ry="2.873735" x="-5.3332" y="57.6668" height="10.6664" width="10.6664" id="left_wheel_in_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="16.2577" y="57.88" id="label_15">
+      <tspan id="labeltext_15" x="6" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">in1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="30.5" y="69.88" id="label_16">
+      <tspan id="labeltext_16" x="6" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">double</tspan>
+    </text>
+    <rect ry="2.873735" x="90.336" y="57.6668" height="10.6664" width="10.6664" id="left_wheel_out_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="89.6692" y="57.88" id="label_17">
+      <tspan id="labeltext_17" x="89.6692" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">out1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="89.6692" y="69.88" id="label_18">
+      <tspan id="labeltext_18" x="89.6692" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">double</tspan>
+    </text>
+  </g>
+  <g id="right_wheel" transform="translate(663.333,357)">
+    <rect style="opacity:1;fill:#eaffea;fill-opacity:1;fill-rule:nonzero;stroke:#4c7f4c;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="frame2" width="92.5" height="88" x="0" y="0" ry="15" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="68.625" y="18.6" id="label_19">
+      <tspan id="labeltext_19" x="8" y="18.6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">right_wheel</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="26.75" y="35.2" id="label_20">
+      <tspan id="labeltext_20" x="8" y="35.2" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">PIPE</tspan>
+    </text>
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_1" width="39.4091" height="24" x="4.5" y="50.2" ry="0" />
+    <rect style="opacity:1;fill:#ffe5b2;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_2" width="29" height="24" x="59" y="50.2" ry="0" />
+    <rect ry="2.873735" x="-5.3332" y="57.6668" height="10.6664" width="10.6664" id="right_wheel_in_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="40.9091" y="57.88" id="label_21">
+      <tspan id="labeltext_21" x="6" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">[b-12] in1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="30.5" y="69.88" id="label_22">
+      <tspan id="labeltext_22" x="6" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">double</tspan>
+    </text>
+    <rect ry="2.873735" x="87.1668" y="57.6668" height="10.6664" width="10.6664" id="right_wheel_out_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="86.5" y="57.88" id="label_23">
+      <tspan id="labeltext_23" x="86.5" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">out1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="86.5" y="69.88" id="label_24">
+      <tspan id="labeltext_24" x="86.5" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">double</tspan>
+    </text>
+  </g>
+  <g id="distance_005" transform="translate(27.3332,275)">
+    <rect style="opacity:1;fill:#eaffea;fill-opacity:1;fill-rule:nonzero;stroke:#4c7f4c;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="frame2" width="89.5" height="88" x="0" y="0" ry="15" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="74.875" y="18.6" id="label_25">
+      <tspan id="labeltext_25" x="8" y="18.6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">distance_005</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="26.75" y="35.2" id="label_26">
+      <tspan id="labeltext_26" x="8" y="35.2" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">PIPE</tspan>
+    </text>
+    <rect style="opacity:1;fill:#ffe5b2;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_1" width="33.5" height="24" x="4.5" y="50.2" ry="0" />
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_2" width="29" height="24" x="56" y="50.2" ry="0" />
+    <rect ry="2.873735" x="-5.3332" y="57.6668" height="10.6664" width="10.6664" id="distance_005_in_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="35" y="57.88" id="label_27">
+      <tspan id="labeltext_27" x="6" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">[d0] in1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="30.5" y="69.88" id="label_28">
+      <tspan id="labeltext_28" x="6" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">double</tspan>
+    </text>
+    <rect ry="2.873735" x="84.1668" y="57.6668" height="10.6664" width="10.6664" id="distance_005_out_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="57.88" id="label_29">
+      <tspan id="labeltext_29" x="83.5" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">out1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="69.88" id="label_30">
+      <tspan id="labeltext_30" x="83.5" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">double</tspan>
+    </text>
+  </g>
+  <g id="distance_004" transform="translate(147.333,198)">
+    <rect style="opacity:1;fill:#eaffea;fill-opacity:1;fill-rule:nonzero;stroke:#4c7f4c;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="frame2" width="89.5" height="88" x="0" y="0" ry="15" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="75.5" y="18.6" id="label_31">
+      <tspan id="labeltext_31" x="8" y="18.6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">distance_004</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="26.75" y="35.2" id="label_32">
+      <tspan id="labeltext_32" x="8" y="35.2" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">PIPE</tspan>
+    </text>
+    <rect style="opacity:1;fill:#ffe5b2;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_1" width="33.5" height="24" x="4.5" y="50.2" ry="0" />
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_2" width="29" height="24" x="56" y="50.2" ry="0" />
+    <rect ry="2.873735" x="-5.3332" y="57.6668" height="10.6664" width="10.6664" id="distance_004_in_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="35" y="57.88" id="label_33">
+      <tspan id="labeltext_33" x="6" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">[d0] in1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="30.5" y="69.88" id="label_34">
+      <tspan id="labeltext_34" x="6" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">double</tspan>
+    </text>
+    <rect ry="2.873735" x="84.1668" y="57.6668" height="10.6664" width="10.6664" id="distance_004_out_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="57.88" id="label_35">
+      <tspan id="labeltext_35" x="83.5" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">out1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="69.88" id="label_36">
+      <tspan id="labeltext_36" x="83.5" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">double</tspan>
+    </text>
+  </g>
+  <g id="distance_008" transform="translate(133.333,500)">
+    <rect style="opacity:1;fill:#eaffea;fill-opacity:1;fill-rule:nonzero;stroke:#4c7f4c;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="frame2" width="89.5" height="88" x="0" y="0" ry="15" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="75.8125" y="18.6" id="label_37">
+      <tspan id="labeltext_37" x="8" y="18.6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">distance_008</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="26.75" y="35.2" id="label_38">
+      <tspan id="labeltext_38" x="8" y="35.2" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">PIPE</tspan>
+    </text>
+    <rect style="opacity:1;fill:#ffe5b2;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_1" width="33.5" height="24" x="4.5" y="50.2" ry="0" />
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_2" width="29" height="24" x="56" y="50.2" ry="0" />
+    <rect ry="2.873735" x="-5.3332" y="57.6668" height="10.6664" width="10.6664" id="distance_008_in_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="35" y="57.88" id="label_39">
+      <tspan id="labeltext_39" x="6" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">[d0] in1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="30.5" y="69.88" id="label_40">
+      <tspan id="labeltext_40" x="6" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">double</tspan>
+    </text>
+    <rect ry="2.873735" x="84.1668" y="57.6668" height="10.6664" width="10.6664" id="distance_008_out_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="57.88" id="label_41">
+      <tspan id="labeltext_41" x="83.5" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">out1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="69.88" id="label_42">
+      <tspan id="labeltext_42" x="83.5" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">double</tspan>
+    </text>
+  </g>
+  <g id="distance_007" transform="translate(21.3332,423)">
+    <rect style="opacity:1;fill:#eaffea;fill-opacity:1;fill-rule:nonzero;stroke:#4c7f4c;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="frame2" width="89.5" height="88" x="0" y="0" ry="15" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="75.1875" y="18.6" id="label_43">
+      <tspan id="labeltext_43" x="8" y="18.6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">distance_007</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="26.75" y="35.2" id="label_44">
+      <tspan id="labeltext_44" x="8" y="35.2" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">PIPE</tspan>
+    </text>
+    <rect style="opacity:1;fill:#ffe5b2;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_1" width="33.5" height="24" x="4.5" y="50.2" ry="0" />
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_2" width="29" height="24" x="56" y="50.2" ry="0" />
+    <rect ry="2.873735" x="-5.3332" y="57.6668" height="10.6664" width="10.6664" id="distance_007_in_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="35" y="57.88" id="label_45">
+      <tspan id="labeltext_45" x="6" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">[d0] in1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="30.5" y="69.88" id="label_46">
+      <tspan id="labeltext_46" x="6" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">double</tspan>
+    </text>
+    <rect ry="2.873735" x="84.1668" y="57.6668" height="10.6664" width="10.6664" id="distance_007_out_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="57.88" id="label_47">
+      <tspan id="labeltext_47" x="83.5" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">out1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="69.88" id="label_48">
+      <tspan id="labeltext_48" x="83.5" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">double</tspan>
+    </text>
+  </g>
+  <g id="distance_006" transform="translate(121.333,368)">
+    <rect style="opacity:1;fill:#eaffea;fill-opacity:1;fill-rule:nonzero;stroke:#4c7f4c;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="frame2" width="89.5" height="88" x="0" y="0" ry="15" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="75.8125" y="18.6" id="label_49">
+      <tspan id="labeltext_49" x="8" y="18.6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">distance_006</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="26.75" y="35.2" id="label_50">
+      <tspan id="labeltext_50" x="8" y="35.2" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">PIPE</tspan>
+    </text>
+    <rect style="opacity:1;fill:#ffe5b2;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_1" width="33.5" height="24" x="4.5" y="50.2" ry="0" />
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_2" width="29" height="24" x="56" y="50.2" ry="0" />
+    <rect ry="2.873735" x="-5.3332" y="57.6668" height="10.6664" width="10.6664" id="distance_006_in_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="35" y="57.88" id="label_51">
+      <tspan id="labeltext_51" x="6" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">[d0] in1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="30.5" y="69.88" id="label_52">
+      <tspan id="labeltext_52" x="6" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">double</tspan>
+    </text>
+    <rect ry="2.873735" x="84.1668" y="57.6668" height="10.6664" width="10.6664" id="distance_006_out_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="57.88" id="label_53">
+      <tspan id="labeltext_53" x="83.5" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">out1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="69.88" id="label_54">
+      <tspan id="labeltext_54" x="83.5" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">double</tspan>
+    </text>
+  </g>
+  <g id="distance_003" transform="translate(7.3332,123)">
+    <rect style="opacity:1;fill:#eaffea;fill-opacity:1;fill-rule:nonzero;stroke:#4c7f4c;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="frame2" width="89.5" height="88" x="0" y="0" ry="15" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="74.5625" y="18.6" id="label_55">
+      <tspan id="labeltext_55" x="8" y="18.6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">distance_003</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="26.75" y="35.2" id="label_56">
+      <tspan id="labeltext_56" x="8" y="35.2" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">PIPE</tspan>
+    </text>
+    <rect style="opacity:1;fill:#ffe5b2;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_1" width="33.5" height="24" x="4.5" y="50.2" ry="0" />
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_2" width="29" height="24" x="56" y="50.2" ry="0" />
+    <rect ry="2.873735" x="-5.3332" y="57.6668" height="10.6664" width="10.6664" id="distance_003_in_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="35" y="57.88" id="label_57">
+      <tspan id="labeltext_57" x="6" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">[d0] in1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="30.5" y="69.88" id="label_58">
+      <tspan id="labeltext_58" x="6" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">double</tspan>
+    </text>
+    <rect ry="2.873735" x="84.1668" y="57.6668" height="10.6664" width="10.6664" id="distance_003_out_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="57.88" id="label_59">
+      <tspan id="labeltext_59" x="83.5" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">out1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="69.88" id="label_60">
+      <tspan id="labeltext_60" x="83.5" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">double</tspan>
+    </text>
+  </g>
+  <g id="distance_002" transform="translate(32.3332,28)">
+    <rect style="opacity:1;fill:#eaffea;fill-opacity:1;fill-rule:nonzero;stroke:#4c7f4c;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="frame2" width="89.5" height="88" x="0" y="0" ry="15" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="75.5" y="18.6" id="label_61">
+      <tspan id="labeltext_61" x="8" y="18.6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">distance_002</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="26.75" y="35.2" id="label_62">
+      <tspan id="labeltext_62" x="8" y="35.2" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">PIPE</tspan>
+    </text>
+    <rect style="opacity:1;fill:#ffe5b2;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_1" width="33.5" height="24" x="4.5" y="50.2" ry="0" />
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_2" width="29" height="24" x="56" y="50.2" ry="0" />
+    <rect ry="2.873735" x="-5.3332" y="57.6668" height="10.6664" width="10.6664" id="distance_002_in_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="35" y="57.88" id="label_63">
+      <tspan id="labeltext_63" x="6" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">[d0] in1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="30.5" y="69.88" id="label_64">
+      <tspan id="labeltext_64" x="6" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">double</tspan>
+    </text>
+    <rect ry="2.873735" x="84.1668" y="57.6668" height="10.6664" width="10.6664" id="distance_002_out_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="57.88" id="label_65">
+      <tspan id="labeltext_65" x="83.5" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">out1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="69.88" id="label_66">
+      <tspan id="labeltext_66" x="83.5" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">double</tspan>
+    </text>
+  </g>
+  <g id="distance_001" transform="translate(157.333,2)">
+    <rect style="opacity:1;fill:#eaffea;fill-opacity:1;fill-rule:nonzero;stroke:#4c7f4c;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="frame2" width="89.5" height="88" x="0" y="0" ry="15" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="73.3125" y="18.6" id="label_67">
+      <tspan id="labeltext_67" x="8" y="18.6" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">distance_001</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="26.75" y="35.2" id="label_68">
+      <tspan id="labeltext_68" x="8" y="35.2" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.5px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">PIPE</tspan>
+    </text>
+    <rect style="opacity:1;fill:#ffe5b2;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_1" width="33.5" height="24" x="4.5" y="50.2" ry="0" />
+    <rect style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#4c4c4c;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="port_frame_2" width="29" height="24" x="56" y="50.2" ry="0" />
+    <rect ry="2.873735" x="-5.3332" y="57.6668" height="10.6664" width="10.6664" id="distance_001_in_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="35" y="57.88" id="label_69">
+      <tspan id="labeltext_69" x="6" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">[d0] in1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="30.5" y="69.88" id="label_70">
+      <tspan id="labeltext_70" x="6" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">double</tspan>
+    </text>
+    <rect ry="2.873735" x="84.1668" y="57.6668" height="10.6664" width="10.6664" id="distance_001_out_0" style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="57.88" id="label_71">
+      <tspan id="labeltext_71" x="83.5" y="57.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">out1</tspan>
+    </text>
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="83.5" y="69.88" id="label_72">
+      <tspan id="labeltext_72" x="83.5" y="69.88" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:end;text-anchor:end">double</tspan>
+    </text>
+  </g>
+    <path style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.0;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 416.333,418 C 556.733,418 509.933,202 650.333,202" id="25" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="538.583" y="308.08" id="label_73">
+      <tspan id="labeltext_73" x="533.333" y="308.08" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">-1</tspan>
+    </text>
+    <path style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.0;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 412.333,152 C 555.133,152 507.533,202 650.333,202" id="24" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="548.583" y="175.08" id="label_74">
+      <tspan id="labeltext_74" x="531.333" y="175.08" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">-0.75</tspan>
+    </text>
+    <path style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.0;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 226.333,563 C 282.733,563 263.933,418 320.333,418" id="8" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="283.333" y="488.58" id="label_75">
+      <tspan id="labeltext_75" x="273.333" y="488.58" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">0.5</tspan>
+    </text>
+    <path style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.0;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 114.333,486 C 237.933,486 196.733,418 320.333,418" id="7" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" />
+    <path style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.0;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 214.333,431 C 277.933,431 256.733,418 320.333,418" id="6" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" />
+    <path style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.0;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 120.333,338 C 240.333,338 200.333,414 320.333,414" id="5" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="224.583" y="374.08" id="label_76">
+      <tspan id="labeltext_76" x="220.333" y="374.08" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">2</tspan>
+    </text>
+    <path style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.0;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 240.333,261 C 284.133,261 269.533,152 313.333,152" id="4" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="281.083" y="204.58" id="label_77">
+      <tspan id="labeltext_77" x="276.833" y="204.58" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">2</tspan>
+    </text>
+    <path style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.0;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 100.333,186 C 228.133,186 185.533,152 313.333,152" id="3" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" />
+    <path style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.0;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 125.333,91 C 238.133,91 200.533,152 313.333,152" id="2" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" />
+    <path style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.0;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 250.333,65 C 288.133,65 275.533,152 313.333,152" id="1" inkscape:connector-curvature="0" sodipodi:nodetypes="cc" />
+    <text xml:space="preserve" style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:Stilu;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" x="291.833" y="106.58" id="label_78">
+      <tspan id="labeltext_78" x="281.833" y="106.58" style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.6px;font-family:'Stilu';-inkscape-font-specification:'Stilu';text-align:start;text-anchor:start">0.5</tspan>
+    </text>
+</svg>

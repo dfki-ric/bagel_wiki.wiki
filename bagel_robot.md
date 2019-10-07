@@ -2,6 +2,7 @@
 
 This tutorial shows how to control a robot in MARS via a Bagel graph.
 
+
 ## 1. We start by running the wizard "bagel_magic":
 
 * If Bagel is installed from source:
@@ -35,6 +36,7 @@ To test the selection you can start MARS with button `6` in the wizard.
 You should see a simple Kephera like robot in a squared environment:
 
 <img width="600px" src="tutorials/bagel_robot/images/robo2.png" /> <br />
+
 
 ## 3. Prepare the simulation configuration
 
@@ -78,6 +80,7 @@ To add the distance sensors to DataBroker we can add two lines as shown in:
 
 <br />
 <img width="600px" src="tutorials/bagel_robot/images/sensor_to_databroker.png" /> <br />
+
 
 ### 4. Create first bagel graph
 
@@ -131,3 +134,38 @@ will generate the motor commands for our robot.
 Now we can open the DataBroker GUI, if not already open, with
 `data/DataBroker`. In that GUI we should have a tab `BagelMARS` where we can
 set the motor commands for the robot.
+
+
+### 6. Create a simple obstacle avoidance
+
+Now we can open BagelGUI and add eight `PIPE` nodes to the graph. We can change
+the name of the nodes in the `NodeData` widget that can be opened with the `D`
+symbol in the toolbar. By rebuilding the graph shown in the following image
+we generate a behavior where the robot turns to the left whenever is senses an
+obstacle.
+
+<br />
+<img width="800px" src="tutorials/bagel_robot/images/robo22.svg" /> <br />
+
+Some hints:
+- To set a bias value (a value that is constantly added to an input) you can
+  right click on the input port and select `configure interface`.
+- Negative motor values move the test robot forward.
+- Edge properties light weights that are multiplied with the connected node
+  output values can be changed in the NodeData widget if the edge is selected.
+- Don't forget to compile the graph. ;-)
+
+To have more structure in the main graph we can create a graph as shown in:
+
+<br />
+<img width="800px" src="tutorials/bagel_robot/images/merge_sensors.png" /> <br />
+
+and change the model name (upper right corner) to `merge_sensors`. When we
+save the model (after renaming it) a new graph is stored in the database.
+**Note:** The database is a local file-based database in the folder structure
+of the software. If you delete the software (folder) you also loose the graphs
+stored in the database.
+
+If we now close the BagelGUI and open it again with the robo2 graph we can add
+the new node with `Database->Add Component` and select `merge_sensor`.
+
