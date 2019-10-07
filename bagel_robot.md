@@ -93,7 +93,7 @@ Whether a port is transferred to DataBroker or not can be toggled by right
 clicking on the port and selecting toggle interface:
 
 <br />
-<img width="600px" src="tutorials/bagel_robot/images/toggle_interface.png" /> <br />
+<img width="300px" src="tutorials/bagel_robot/images/toggle_interface.png" /> <br />
 
 Three modes are available:
 
