@@ -65,4 +65,4 @@ The following bootstrap script will use [PyBob](https://github.com/rock-simulati
 
 ## Tutorials
 
-* [Control small robot via Bagel graph](tutorials/bagel_robot/bagel_robot)
+* [Control small robot via Bagel graph](bagel_robot)
