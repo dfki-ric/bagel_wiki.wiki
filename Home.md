@@ -61,3 +61,8 @@ The following bootstrap script will use [PyBob](https://github.com/rock-simulati
     bash bootstrap_magic.sh
 
 **Note**: Run the script with `bash bootstrap_magic.sh`.
+
+
+## Tutorials
+
+* [Control small robot via Bagel graph](tutorials/bagel_robot)
