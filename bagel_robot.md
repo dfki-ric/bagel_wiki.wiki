@@ -15,10 +15,10 @@ This tutorial shows how to control a robot in MARS via a Bagel graph.
 
 * If Bagel is installed from binary release [link](https://github.com/dfki-ric/bagel_wiki/releases) start the software depending on your operating system:
 
-** macOS: Start the `BagelMagic.app`
-** Windows: Start the `run.bat` in the downloaded folder
-** Ubuntu: Start `BagelMagic` in the downloaded folder
-  **Note**: You don't have to use the install option.
+  * macOS: Start the `BagelMagic.app`
+  * Windows: Start the `run.bat` in the downloaded folder
+  * Ubuntu: Start `BagelMagic` in the downloaded folder
+    **Note**: You don't have to use the install option.
 
 If the wizard is running you should see the following GUI:
 
