@@ -122,7 +122,7 @@ hold down the right mouse button and move the pointer to the upper right
 corner of the view.
 
 <br />
-<img width="600px" src="tutorials/bagel_robot/images/GraphView.png" /> <br />
+<img width="800px" src="tutorials/bagel_robot/images/GraphView.png" /> <br />
 
 We can sort the nodes as shown in the image. However, the eight BagelMARS:distance_00* nodes are not yet generated in this tutorial. By creating edges from
 the `BagelMARS:outputs` nodes to the `mars_sim:cmd/Motors*` nodes the graph
