@@ -22,14 +22,14 @@ This tutorial shows how to control a robot in MARS via a Bagel graph.
 If the wizzard is running you should see the following GUI:
 
 <br />
-<img width="600px" src="../../images/bagel_magic_h.png" />
+<img width="600px" src="../images/bagel_magic_h.png" />
 <br />
 
 
 2. Make the environment and robot selection as shown in:
 
 <br />
-<img width="600px" src="images/BagelMagic_GUI" />
+<img width="600px" src="../tutorials/bagel_robot/images/BagelMagic_GUI.png" />
 <br />
 
 To test the selection you can start MARS with button `6` in the wizzard.
