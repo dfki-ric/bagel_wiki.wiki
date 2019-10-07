@@ -110,3 +110,24 @@ wizard. *Note:* If you forget to compile the graph an old version is loaded
 into MARS which is currently a typical pitfall.
 
 
+### 5. Connect the graph outputs with the robot actuators
+
+To generate connections in DataBroker we can use the `data_broker_graph_view`
+module. First we have to start the simulation (button `6` in the wizard). To
+open the module click `DataBrokerGraphView->show window`. On the
+right hand side of the window we can enter filter options. For our example we
+can add the filters `*Bagel*`, `*Motors*`, and `*Sensors*`. With the right
+mouse button we can move the view. To show up the data nodes we might have to
+hold down the right mouse button and move the pointer to the upper right
+corner of the view.
+
+<br />
+<img width="300px" src="tutorials/bagel_robot/images/GraphView.png" /> <br />
+
+We can sort the nodes as shown in the image. However, the eight BagelMARS:distance_00* nodes are not yet generated in this tutorial. By creating edges from
+the `BagelMARS:outputs` nodes to the `mars_sim:cmd/Motors*` nodes the graph
+will generate the motor commands for our robot.
+
+Now we can open the DataBroker GUI, if not already open, with
+`data/DataBroker`. In that GUI we should have a tab `BagelMARS` where we can
+set the motor commands for the robot.
