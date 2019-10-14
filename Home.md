@@ -14,8 +14,7 @@ design, execute, test, and validate Bagel graphs. The graphs can be
 defined in yaml files, see [Bagel-Format](Bagel-Format). The single
 components can either be build from source (see
 [install from source](#install-from-source)) or be installed via a precompiled
-package (tbd).
-[//]: # (see [precompiled package](#precompiled-package)).)
+package ([precompiled package](https://github.com/dfki-ric/bagel_wiki/releases)).
 
 ## Tools and Libraries
 
