@@ -61,6 +61,13 @@ The following bootstrap script will use [PyBob](https://github.com/rock-simulati
 
 **Note**: Run the script with `bash bootstrap_magic.sh`.
 
+To start `Bagel Magic` type:
+```
+  cd bob-magic-dev
+  source env.sh
+  cd bagel/bagel_magic
+  python gui.py
+```
 
 ## Tutorials
 
