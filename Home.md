@@ -54,6 +54,11 @@ package ([precompiled package](https://github.com/dfki-ric/bagel_wiki/releases))
 
 
 ## Install from Source
+
+Install dependencies:
+
+    sudo apt install python python-yaml git
+
 The following bootstrap script will use [PyBob](https://github.com/rock-simulation/pybob) to install the Bagel components:
 
     wget https://raw.githubusercontent.com/dfki-ric/bagel_wiki/master/bootstrap_magic.sh
