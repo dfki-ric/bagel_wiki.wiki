@@ -59,11 +59,11 @@ Install dependencies for Ubuntu:
 
 Ubuntu 18.04:
 
-    sudo apt install python-yaml git
+    sudo apt install python-yaml git python-pyqt5
 
 Ubuntu 20.04:
 
-    sudo apt install python-is-python3 python3-yaml git
+    sudo apt install python-is-python3 python3-yaml git python3-pyqt5
 
 If you have a minimal installation of Ubuntu you also have to install a c++ compiler:
 
