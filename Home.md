@@ -59,7 +59,7 @@ Install dependencies for Ubuntu:
 
 Ubuntu 18.04:
 
-    sudo apt install python-yaml git python-pyqt5
+    sudo apt install python-yaml git python-pyqt4
 
 Ubuntu 20.04:
 
