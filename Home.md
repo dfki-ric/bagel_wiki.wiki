@@ -55,9 +55,20 @@ package ([precompiled package](https://github.com/dfki-ric/bagel_wiki/releases))
 
 ## Install from Source
 
-Install dependencies:
+Install dependencies for Ubuntu:
 
-    sudo apt install python python-yaml git
+Ubuntu 18.04:
+
+    sudo apt install python-yaml git
+
+Ubuntu 20.04:
+
+    sudo apt install python-is-python3 python3-yaml git
+
+If you have a minimal installation of Ubuntu you also have to install a c++ compiler:
+
+    sudo apt install g++ make
+
 
 The following bootstrap script will use [PyBob](https://github.com/rock-simulation/pybob) to install the Bagel components:
 
