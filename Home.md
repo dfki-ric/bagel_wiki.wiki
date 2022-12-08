@@ -18,7 +18,7 @@ package ([precompiled package](https://github.com/dfki-ric/bagel_wiki/releases))
 
 ## Tools and Libraries
 
-### Bagel Magic ([link](Bagel-Magic))
+### Bagel Magic [[Bagel-Magic]]
   The BagelMagic GUI is a wizard to easily create a Bagel graph
   for a selected robot model and to configure the
   simulation to test the graph with the model in a selected simulation scenario
@@ -26,18 +26,18 @@ package ([precompiled package](https://github.com/dfki-ric/bagel_wiki/releases))
   to design and test Bagel graphs. <br />
   <img width="600px" src="images/bagel_magic.png" /> <br />
 
-### Bagel GUI ([link](Bagel-GUI))
+### Bagel GUI [[Bagel-GUI]]
   BagelGui is an application to graphically visualize and edit Bagel graphs. <br />
 <img width="600px" src="images/bagel_gui.png" />
 
-### c_bagel ([link](c_bagel))
+### c_bagel [[c_bagel]]
   The c_bagel is a pure C implementation to load, execute, and save Bagel graphs.
 
 ### cpp_bagel_wrapper ([link](https://github.com/dfki-ric/cpp_bagel_wrapper))
   This library provides a comfortable interface to load and execute Bagel graphs from
   within C++ projects.
 
-### bagel_db ([link](bagel_db))
+### bagel_db [[bagel_db]]
   A file system-based database to manage Bagel graphs.
 
 ### bagel_unit_testing ([link](https://github.com/dfki-ric/bagel_unit_testing))
